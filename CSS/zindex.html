@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        div{
+            width: 400px;
+            height: 300px;
+            border: 1px solid black;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+    <div style="background-color: beige; z-index: -2; top:100px; left:0;">box2</div>
+    <div style="background-color: rgba(127, 255, 212, 0.473); top:0; left:100px;">box1</div>
+
+    <div style="z-index: -1; background-color: blue; top:100px; left:100px;">box 3</div>
+</body>
+</html>
