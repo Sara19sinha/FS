@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<style>
+    body{
+        height: 97vh;
+        width: 97vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(-130deg,rgb(4, 96, 170),lavender,lavender,lavender,lavender,white);
+    }
+    .main{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .form>h1{
+        color: rgba(56, 199, 204, 0.637);
+    }
+    .FormPara{
+        color: grey;
+        width: 350px;
+    }
+    .form{
+        padding: 70px;
+        position: absolute;
+        left: 50%;
+        background-color: white;
+        border-radius: 15px;
+    }
+    .inpDiv{
+        display: flex;
+        flex-direction: column;
+    }
+    input{
+        height: 40px;
+        width: 250px;
+        margin-top: 30px;
+        background-color: rgb(245, 238, 238);
+        border: 2px solid rgb(201, 198, 198);
+    }
+    .btn{
+        margin-top: 30px;
+        height:45px;
+        width: 250px;
+        color: white;
+        background: linear-gradient(to right,rgba(35, 0, 130, 0.753),rgb(112, 168, 190),rgb(137, 172, 187));
+    }
+    .cnt{
+        z-index: 33;
+        position: absolute;
+        left: 25%;
+        border-radius: 20px;
+        background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20210807/pngtree-business-wallpaper-simple-gradient-dark-blue-light-blue-background-image_758112.jpg");
+        padding: 30px;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+    }
+    .cntPara{
+        width: 350px;
+    }
+    .cntHead{
+        width: 350px;
+        font-size: 45px;
+        word-spacing: 20px;
+        color: rgb(68, 66, 66);
+    }
+    .sp1{
+        color: white;
+    }
+    .slack{
+        font-size: 70px;
+        color: white;
+    }
+    .LMbtn{
+        height: 30px;
+        border: 2px solid white;
+        background-color: transparent;
+        padding: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        border-radius: 10px;
+    }
+    .btnDiv{
+        position: relative;
+    }
+    .arrow{
+        position: absolute;
+        top: 5px;
+        left: 95px;
+        color: white;
+        font-size: 30px;
+    }
+    .inp1{
+        border-left: 7px solid turquoise;
+        border-top: 2px solid rgb(201, 198, 198);
+        background-color: white;
+    }
+</style>
+
+<body>
+    <div class="main">
+        <div class="cnt">
+            <div>
+                <i class="fa-brands fa-slack slack"></i>
+            </div>
+            <h1 class="cntHead">
+                We Are <span class="sp1">Disha Institute</span>
+            </h1>
+            <p class="cntPara">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo rerum ab adipisci repellendus animi omnis
+                beatae repudiandae magni numquam 
+            </p>
+            <div class="btnDiv">
+                <button class="LMbtn">Learn More</button>
+                <i class="fa-solid fa-arrow-right-long arrow"></i>
+            </div>
+        </div>
+        <div class="form">
+            <h1>Hello</h1>
+            <p class="FormPara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui quia est veritatis laborum sapiente modi nam</p>
+            <div class="inpDiv">
+                <input type="text" class="inp1" placeholder="demo@gmail.com">
+                <input type="text" placeholder="password">
+            </div>
+            <button class="btn">Login</button>
+            <p>Dont Have Account ? <a href="#">sign in</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
